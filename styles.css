@@ -1,0 +1,28 @@
+.mainWrapper {
+  top: 20%;
+  left: 20%;
+  height: 10vh;
+  width: 50vw;
+  border-radius: 10px;
+  border: 3px solid black;
+  padding: 1%;
+}
+.mainWrapper.limit {
+  top: 20%;
+  left: 20%;
+  height: 10vh;
+  width: 50vw;
+  border-radius: 10px;
+  border: 3px solid red;
+  padding: 1%;
+}
+.counterWrap {
+  display: flex;
+  flex-direction: row;
+  padding: 1%;
+  float: right;
+}
+.inputArea {
+  width: 45vw;
+  border: none;
+}
